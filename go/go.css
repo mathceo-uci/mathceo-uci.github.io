@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap");
+:root { --ink:#1d1b20; --muted:#4a4458; --accent:#4b2e83; --line:#d8d3e0; --soft:#f4f1f8; }
+* { box-sizing: border-box; }
+body { margin:0; font-family:Roboto, Arial, sans-serif; color:var(--ink); background:#fff; line-height:1.5; }
+main { max-width:960px; margin:0 auto; padding:2rem 1.25rem 4rem; }
+h1 { font-size:1.6rem; margin:0 0 .5rem; color:var(--accent); }
+a { color:var(--accent); }
+a:focus-visible, input:focus-visible, select:focus-visible, button:focus-visible { outline:3px solid #f2a900; outline-offset:2px; }
+.skip { position:absolute; left:-999px; } .skip:focus { left:1rem; top:1rem; background:#fff; padding:.5rem; }
+.controls { display:flex; flex-wrap:wrap; gap:.75rem; margin:1rem 0; align-items:end; }
+label { display:block; font-weight:500; font-size:.9rem; }
+input, select { font:inherit; padding:.45rem .6rem; border:1px solid var(--muted); border-radius:6px; min-width:14rem; }
+table { width:100%; border-collapse:collapse; font-size:.95rem; }
+caption { text-align:left; color:var(--muted); padding:.25rem 0 .5rem; }
+th, td { text-align:left; padding:.5rem; border-bottom:1px solid var(--line); vertical-align:top; }
+th { background:var(--soft); }
+code { font-size:.9em; background:var(--soft); padding:.1rem .3rem; border-radius:4px; word-break:break-all; }
+button.copy { font:inherit; font-size:.85rem; padding:.2rem .55rem; border:1px solid var(--accent); background:#fff; color:var(--accent); border-radius:5px; cursor:pointer; }
+tr.cancelled td { color:var(--muted); text-decoration:line-through; }
+.note { color:var(--muted); font-size:.9rem; }
+.sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }

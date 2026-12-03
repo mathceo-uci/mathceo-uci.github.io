@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found - UCI Math CEO</title>
+<link rel="stylesheet" href="/go/go.css">
+</head>
+<body>
+<main id="go-message" aria-live="polite">
+  <h1>Page not found</h1>
+  <p><a href="/">Go to the UCI Math CEO home page</a> or <a href="/go/">see all Math CEO links</a>.</p>
+</main>
+<script>
+  // Permanent links that do not have their own folder yet still work:
+  // /go/<slug> is looked up in /go/links.csv.
+  if (window.location.pathname.toLowerCase().indexOf("/go/") === 0) {
+    document.title = "Opening link - UCI Math CEO";
+    document.getElementById("go-message").innerHTML = "<h1>Opening link…</h1>";
+    var s = document.createElement("script");
+    s.src = "/go/go.js";
+    document.body.appendChild(s);
+  }
+</script>
+</body>
+</html>

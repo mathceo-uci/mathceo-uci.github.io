@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Permanent links - UCI Math CEO</title>
+<link rel="stylesheet" href="/go/go.css">
+</head>
+<body>
+<a class="skip" href="#links">Skip to the list of links</a>
+<main>
+  <h1>UCI Math CEO permanent links</h1>
+  <p>These links never change. When a video or file is replaced, the link keeps working and opens the new version.
+     Add <code>?t=1:35</code> to a video link to start at 1:35.</p>
+
+  <div class="controls" role="search">
+    <div>
+      <label for="q">Search links</label>
+      <input id="q" type="search" placeholder="e.g. m6 sw, coaching, videos" autocomplete="off">
+    </div>
+    <div>
+      <label for="kind">Type</label>
+      <select id="kind"><option value="">All types</option></select>
+    </div>
+  </div>
+  <p id="count" class="note" aria-live="polite"></p>
+
+  <table id="links">
+    <caption>Each permanent link, what it is, and its type</caption>
+    <thead><tr><th scope="col">Permanent link</th><th scope="col">What it opens</th><th scope="col">Type</th><th scope="col"><span class="sr-only">Copy</span></th></tr></thead>
+    <tbody><tr><td colspan="4">Loading…</td></tr></tbody>
+  </table>
+  <p class="note">The list lives in <code>go/links.csv</code> in the site's GitHub repository.</p>
+</main>
+<script>window.MATHCEO_GO_NO_REDIRECT = true;</script>
+<script src="/go/go.js"></script>
+<script>
+(function () {
+  var G = window.MathCEOGo, rows = [];
+  var base = location.origin + "/go/";
+  var tbody = document.querySelector("#links tbody"), q = document.getElementById("q"),
+      kind = document.getElementById("kind"), count = document.getElementById("count");
+  function esc(s) { var d = document.createElement("div"); d.textContent = s; return d.innerHTML; }
+  function draw() {
+    var words = q.value.toLowerCase().split(/\s+/).filter(Boolean), k = kind.value, shown = 0, html = "";
+    rows.forEach(function (r) {
+      var hay = (r.slug + " " + r.title + " " + r.type + " " + r.notes).toLowerCase();
+      if (k && r.type !== k) return;
+      if (!words.every(function (w) { return hay.indexOf(w) >= 0; })) return;
+      shown++;
+      var link = base + r.slug, off = /^cancelled$/i.test(r.status);
+      html += "<tr" + (off ? " class=\"cancelled\"" : "") + "><td><a href=\"/go/" + esc(r.slug) + "\">" + esc(r.slug) + "</a></td>" +
+        "<td>" + esc(r.title) + (off ? " <em>(cancelled)</em>" : "") + "</td><td>" + esc(r.type) + "</td>" +
+        "<td><button class=\"copy\" type=\"button\" data-link=\"" + esc(link) + "\" aria-label=\"Copy link for " + esc(r.title || r.slug) + "\">Copy</button></td></tr>";
+    });
+    tbody.innerHTML = html || "<tr><td colspan=\"4\">No links match.</td></tr>";
+    count.textContent = shown + " of " + rows.length + " links shown";
+  }
+  tbody.addEventListener("click", function (e) {
+    var b = e.target.closest("button.copy"); if (!b) return;
+    navigator.clipboard.writeText(b.getAttribute("data-link")).then(function () {
+      b.textContent = "Copied"; setTimeout(function () { b.textContent = "Copy"; }, 1500);
+    });
+  });
+  fetch("/go/links.csv", { cache: "no-cache" }).then(function (r) { return r.text(); }).then(function (t) {
+    rows = G.parseCSV(t).filter(function (r) { return r.slug; });
+    rows.sort(function (a, b) { return a.slug.localeCompare(b.slug, undefined, { numeric: true }); });
+    var types = {}; rows.forEach(function (r) { if (r.type) types[r.type] = 1; });
+    Object.keys(types).sort().forEach(function (t) { var o = document.createElement("option"); o.value = o.textContent = t; kind.appendChild(o); });
+    var pre = new URLSearchParams(location.search).get("q");
+    if (pre) q.value = pre;
+    draw();
+  });
+  q.addEventListener("input", draw); kind.addEventListener("change", draw);
+})();
+</script>
+</body>
+</html>
