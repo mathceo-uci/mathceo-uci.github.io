@@ -94,6 +94,9 @@
       // Google Slides / Docs: switch /edit or /export to the embeddable view
       var g = target.match(/^(https:\/\/docs\.google\.com\/presentation\/d\/[^/]+)/);
       if (g) return g[1] + "/embed?start=false&loop=false&delayms=60000";
+      // Google Drive file (e.g. an mp4 video): the /preview view plays inside an iframe
+      var dr = target.match(/^(https:\/\/drive\.google\.com\/file\/d\/[^/?]+)/);
+      if (dr) return dr[1] + "/preview";
     }
     return target;
   }
