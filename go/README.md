@@ -51,5 +51,7 @@ A new link works right away (`404.html` handles it). A GitHub Action then gives 
 - `?t=1:35` (or `?t=95`) starts a YouTube video at 1:35. Example: `/go/f26/m6/video-merge-spell?t=1:35`
 - `?embed=1` gives the embeddable player, for an iframe in Canvas or PreTeXt:
   `<iframe src="https://mathceo-uci.github.io/go/f26/m6/video-merge-spell?embed=1" title="Merge Spell video" ...>`
+  This works for YouTube videos and playlists, Google Slides, and Google Drive files such as an mp4 in a Media folder
+  (Drive's `/preview` player), e.g. `https://mathceo-uci.github.io/go/hawaii/video-pele?embed=1`.
 
 Google Slides "Insert video" needs a real YouTube address, not a `/go/` link. After a re-upload, those embeds still need to be swapped by hand.

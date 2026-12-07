@@ -15,3 +15,12 @@ f26/m4/videos,https://www.youtube.com/playlist?list=PLPd4y9USdx2I,playlist,M4 A 
 f26/m5/videos,https://www.youtube.com/playlist?list=PLF0cCqSzaXRw,playlist,M5 - videos (YouTube playlist),,CHECK: playlist id in the calendar looks too short
 f26/m7/videos,https://www.youtube.com/playlist?list=PLUR0FbfAVaZA,playlist,M7 - videos (YouTube playlist),,CHECK: playlist id in the calendar looks too short
 hawaii/workbook,https://mathceo-uci.github.io/hawaii-workbook/,web,A Trip to Hawaii - PreTeXt workbook,,Example of a link to a page on this site
+hawaii/videos,https://drive.google.com/drive/folders/1peeJsXeeNx8wEXXpDY3kMAcYtodgaqpK,folder,A Trip to Hawaii - mentor videos (Drive Media folder),,"Cartoon v2, 2026-12-07; 720p mp4 + English .srt"
+hawaii/video-goals,https://drive.google.com/file/d/1LHW5G18293DBIXgLzj-1pEe1ZdTsxTZg/view,video,A Trip to Hawaii - Goals (video),,PreTeXt: module introduction
+hawaii/video-body-lengths,https://drive.google.com/file/d/1iw1h61XQ-rPvKE-RJ9DIZpiQtluyk9Fu/view,video,A Trip to Hawaii - Activity 1.1 Body Lengths (video),,PreTeXt: sec-body-lengths; replaces YouTube AAcg_Y1OpR4
+hawaii/video-measuring-tape,https://drive.google.com/file/d/1UMcB5Jc-Cz7pCdNoAVJFVr5eI0W_FYEL/view,video,A Trip to Hawaii - Activity 1.2 Let's Build a Measuring Tape (video),,PreTeXt: sec-measuring-tape
+hawaii/video-spin-it,https://drive.google.com/file/d/1Uyi4Pshmc2Atu34aA9ObXra2YXMOufo_/view,video,A Trip to Hawaii - Activity 1.3 Spin It! (video),,PreTeXt: sec-spin-it
+hawaii/video-our-data,https://drive.google.com/file/d/1y9_qRRu4EPSdLA7S2L0sLpP9odVdCBnK/view,video,A Trip to Hawaii - Activity 1.4 Our Data! (video),,PreTeXt: sec-our-data
+hawaii/video-conversions,https://drive.google.com/file/d/1bSZ75J3OFve-u8OueUvHdhnvHVmP8ulC/view,video,A Trip to Hawaii - Activity 2.1 Conversions (video),,PreTeXt: sec-conversions; replaces YouTube GvgqJ-iG0LE
+hawaii/video-pele,https://drive.google.com/file/d/175CohuPUUn1AAePSNcyewpPfqO8eCF9S/view,video,A Trip to Hawaii - Activity 2.3 Pele (video),,PreTeXt: sec-pele
+hawaii/video-more-units-muku,https://drive.google.com/file/d/1pVx5jCuXGZ4NzxrEK-eOLnv_tU3O8wx9/view,video,"A Trip to Hawaii - Activities 2.2, 2.4, 3.1 More Units, the Muku and Reflection (video)",,"PreTeXt: sec-more-units, sec-muku, sec-reflection"
