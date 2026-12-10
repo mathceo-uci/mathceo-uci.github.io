@@ -1,0 +1,48 @@
+1
+00:00:04,300 --> 00:00:10,341
+Activity 2.1: Conversions. Let’s record all our conversions in one table.
+
+2
+00:00:10,391 --> 00:00:14,931
+Read each row like this: 1 kīkoʻo equals about 2 poho.
+
+3
+00:00:15,131 --> 00:00:20,587
+Two values are given: that 2, and a 1/4. The 2 is an approximation.
+
+4
+00:00:20,987 --> 00:00:25,663
+Start with the diagonal: 1 poho is 1 poho. All ones!
+
+5
+00:00:25,863 --> 00:00:30,729
+Below the diagonal, each bigger unit is about 2 times the one before.
+
+6
+00:00:30,929 --> 00:00:37,717
+Above it, flip the numbers: 1 haʻilima is 4 poho, so 1 poho is 1/4 haʻilima.
+
+7
+00:00:38,117 --> 00:00:41,980
+Encourage fractions. They make the patterns easier to see.
+
+8
+00:00:42,380 --> 00:00:48,245
+What do students notice? Mirror pairs across the diagonal, like 4 and 1/4.
+
+9
+00:00:48,445 --> 00:00:53,401
+Every value is a power of 2. And each row is 2 times the row above.
+
+10
+00:00:53,601 --> 00:00:58,767
+Some values come from others, with no measuring at all. Ask for examples!
+
+11
+00:00:59,167 --> 00:01:05,090
+Surprise them with the anana: 2 iwilei, or 4 haʻilima. A binary system!
+
+12
+00:01:05,490 --> 00:01:10,960
+Teaching tip: don’t just fill the table. Find more than one way to get each value.
+

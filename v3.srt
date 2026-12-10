@@ -1,0 +1,60 @@
+1
+00:00:04,300 --> 00:00:09,627
+Activity 1.3: Spin It! A game to practice the four body lengths.
+
+2
+00:00:09,677 --> 00:00:12,344
+Spin the spinner twice to get two units.
+
+3
+00:00:12,544 --> 00:00:15,830
+Roll a six-sided die. Call the number p.
+
+4
+00:00:16,030 --> 00:00:20,773
+Make an equation: p of the first unit equals how many of the second?
+
+5
+00:00:21,173 --> 00:00:25,199
+Example: we spin poho, then iwilei, and we roll a 2.
+
+6
+00:00:25,249 --> 00:00:28,238
+So: 2 poho equals how many iwilei?
+
+7
+00:00:28,638 --> 00:00:32,750
+Draw a tape diagram. One iwilei is about 8 poho.
+
+8
+00:00:32,800 --> 00:00:38,317
+Our 2 poho cover a quarter of it. So 2 poho is about 1/4 iwilei.
+
+9
+00:00:38,717 --> 00:00:43,467
+The opposite equation works too: 2 iwilei is about 16 poho.
+
+10
+00:00:43,867 --> 00:00:48,566
+Solve with your bodies too. Approximations and rounding are welcome!
+
+11
+00:00:49,166 --> 00:00:53,245
+Optional challenge: relate to a standard unit, like inches.
+
+12
+00:00:53,295 --> 00:00:57,883
+Laura and Carlos spin an iwilei, choose inches, and roll a 5.
+
+13
+00:00:57,933 --> 00:01:03,172
+First, everyone shares something about 5 iwilei long. A car? A boat?
+
+14
+00:01:03,572 --> 00:01:10,839
+Then pairs solve it. If an iwilei is about 25 inches, that’s about 125 inches.
+
+15
+00:01:11,239 --> 00:01:16,313
+Each correct answer earns 1 point. Then show the answer with a diagram.
+

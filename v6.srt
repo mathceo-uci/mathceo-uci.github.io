@@ -1,0 +1,72 @@
+1
+00:00:04,300 --> 00:00:10,856
+Activity 2.3: Pele. In Hawaiian religion, she is the goddess of volcanoes and fire.
+
+2
+00:00:10,906 --> 00:00:17,584
+Out of respect, many call her Madame Pele or Tūtū Pele. Her spirit is said to live at Kīlauea.
+
+3
+00:00:17,984 --> 00:00:23,279
+Problem 1: you want to make a sculpture of Pele, 45 to 50 feet tall.
+
+4
+00:00:23,329 --> 00:00:29,150
+Complete the table: how long is 1 poho, 1 kīkoʻo, and so on, for the statue?
+
+5
+00:00:29,350 --> 00:00:35,777
+Careful! Some students just convert their own body to feet. The table is about the giant statue.
+
+6
+00:00:35,977 --> 00:00:41,193
+Hint: imagine YOU are 45 feet tall. How long is 1 poho of you now?
+
+7
+00:00:41,243 --> 00:00:46,382
+Ranges are tricky. Try one height first, like 45, then do 50.
+
+8
+00:00:46,782 --> 00:00:51,671
+Approach 1: a “me” table. Say my height is 5.25 feet.
+
+9
+00:00:51,721 --> 00:01:03,826
+45 ÷ 5.25 is about 8.6, and 50 ÷ 5.25 is about 9.5. Scale all my measures by that.
+
+10
+00:01:04,426 --> 00:01:10,253
+Approach 2: Carlos helps Lucy measure her height in kīkoʻo. About 8.3.
+
+11
+00:01:10,303 --> 00:01:22,244
+45 ÷ 8.3 is about 5.4, and 50 ÷ 8.3 is about 6. So 1 kīkoʻo is 5.4 to 6 feet.
+
+12
+00:01:22,444 --> 00:01:29,602
+Halve it for poho: 2.7 to 3 feet. Double it for haʻilima: 10.8 to 12 feet.
+
+13
+00:01:29,652 --> 00:01:34,359
+Double again for iwilei: 21.6 to 24 feet.
+
+14
+00:01:34,959 --> 00:01:41,285
+Problem 2: a small figure of Pele, where 1 kīkoʻo is 1.25 inches.
+
+15
+00:01:41,335 --> 00:01:49,197
+With a height of 8.3 kīkoʻo: 8.3 × 1.25 is about 10.4 inches.
+
+16
+00:01:49,247 --> 00:01:56,113
+A student who is about 8 kīkoʻo tall gets 8 × 1.25 = 10 inches.
+
+17
+00:01:56,313 --> 00:02:00,543
+No single answer! It depends on the body ratio you assume.
+
+18
+00:02:00,593 --> 00:02:05,210
+Answers should still be close. Big gaps? Look back at the assumptions.
+

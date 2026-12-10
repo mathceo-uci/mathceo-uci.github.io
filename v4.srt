@@ -1,0 +1,60 @@
+1
+00:00:04,300 --> 00:00:10,398
+Activity 1.4: Our Data! Each group measures their own iwilei and kīkoʻo.
+
+2
+00:00:10,448 --> 00:00:14,427
+Measure in inches, and round to the nearest quarter of an inch.
+
+3
+00:00:14,477 --> 00:00:18,441
+Sharing our measures builds community. Every body counts!
+
+4
+00:00:18,841 --> 00:00:21,703
+Here is some sample data from six people.
+
+5
+00:00:22,503 --> 00:00:27,693
+Question 1: how much variation? Look at how wide each dot plot is.
+
+6
+00:00:27,893 --> 00:00:35,735
+Iwilei goes from 23.75 to 26.75 inches: a spread of 3 inches.
+
+7
+00:00:35,935 --> 00:00:42,304
+Kīkoʻo goes from 6.25 to 6.75 inches: only half an inch.
+
+8
+00:00:42,704 --> 00:00:47,882
+Question 2: a typical value? The median, the middle of the data, works well.
+
+9
+00:00:48,082 --> 00:00:54,900
+Iwilei center: 25.25 inches. Kīkoʻo center: 6.5 inches.
+
+10
+00:00:55,300 --> 00:01:00,493
+Question 3: any outliers? Not here. All the dots stay close together.
+
+11
+00:01:01,093 --> 00:01:07,390
+Question 4: divide iwilei by kīkoʻo with a calculator. Round to one decimal.
+
+12
+00:01:07,590 --> 00:01:12,981
+The ratios stay close to 3.9, from 3.8 to 4.0.
+
+13
+00:01:13,181 --> 00:01:19,385
+Bodies differ, but the ratio barely changes: an iwilei is about 4 kīkoʻo.
+
+14
+00:01:19,985 --> 00:01:24,728
+Going deeper? Plot each person as a point, and look for a trend line.
+
+15
+00:01:25,128 --> 00:01:28,534
+You can even turn this into a project for your students!
+
