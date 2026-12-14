@@ -1,0 +1,155 @@
+{
+ "repo": "mathceo-uci/mathceo-uci.github.io",
+ "links": {
+  "f26/c6/coaching": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/c6/coaching-pdf": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m4/videos": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m5/videos": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m6/la": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m6/prep-hw": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m6/ref-hw": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m6/sw": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m6/sw-es": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m6/sw-es-pdf": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m6/sw-pdf": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m6/tg": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m6/tg-pdf": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m6/videos": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m7/videos": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "hawaii/video-body-lengths": {
+   "added": "2026-12-07T20:02:27+00:00",
+   "changed": "2026-12-10T05:45:29+00:00",
+   "changed_commit": "6a62fbe6a0b4416df57f9bfaa192f9e6a3b32c79",
+   "url_since": "2026-12-10T05:45:29+00:00"
+  },
+  "hawaii/video-conversions": {
+   "added": "2026-12-07T20:02:27+00:00",
+   "changed": "2026-12-10T05:45:29+00:00",
+   "changed_commit": "6a62fbe6a0b4416df57f9bfaa192f9e6a3b32c79",
+   "url_since": "2026-12-10T05:45:29+00:00"
+  },
+  "hawaii/video-goals": {
+   "added": "2026-12-07T20:02:27+00:00",
+   "changed": "2026-12-10T05:45:29+00:00",
+   "changed_commit": "6a62fbe6a0b4416df57f9bfaa192f9e6a3b32c79",
+   "url_since": "2026-12-10T05:45:29+00:00"
+  },
+  "hawaii/video-measuring-tape": {
+   "added": "2026-12-07T20:02:27+00:00",
+   "changed": "2026-12-10T05:45:29+00:00",
+   "changed_commit": "6a62fbe6a0b4416df57f9bfaa192f9e6a3b32c79",
+   "url_since": "2026-12-10T05:45:29+00:00"
+  },
+  "hawaii/video-more-units-muku": {
+   "added": "2026-12-07T20:02:27+00:00",
+   "changed": "2026-12-10T05:45:29+00:00",
+   "changed_commit": "6a62fbe6a0b4416df57f9bfaa192f9e6a3b32c79",
+   "url_since": "2026-12-10T05:45:29+00:00"
+  },
+  "hawaii/video-our-data": {
+   "added": "2026-12-07T20:02:27+00:00",
+   "changed": "2026-12-10T05:45:29+00:00",
+   "changed_commit": "6a62fbe6a0b4416df57f9bfaa192f9e6a3b32c79",
+   "url_since": "2026-12-10T05:45:29+00:00"
+  },
+  "hawaii/video-pele": {
+   "added": "2026-12-07T20:02:27+00:00",
+   "changed": "2026-12-10T05:45:29+00:00",
+   "changed_commit": "6a62fbe6a0b4416df57f9bfaa192f9e6a3b32c79",
+   "url_since": "2026-12-10T05:45:29+00:00"
+  },
+  "hawaii/video-spin-it": {
+   "added": "2026-12-07T20:02:27+00:00",
+   "changed": "2026-12-10T05:45:29+00:00",
+   "changed_commit": "6a62fbe6a0b4416df57f9bfaa192f9e6a3b32c79",
+   "url_since": "2026-12-10T05:45:29+00:00"
+  },
+  "hawaii/videos": {
+   "added": "2026-12-07T20:02:27+00:00",
+   "changed": "2026-12-10T05:45:29+00:00",
+   "changed_commit": "6a62fbe6a0b4416df57f9bfaa192f9e6a3b32c79",
+   "url_since": "2026-12-10T05:45:29+00:00"
+  },
+  "hawaii/workbook": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  }
+ }
+}
