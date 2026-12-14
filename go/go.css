@@ -40,3 +40,4 @@ dl.info dt { font-weight:500; } dl.info dd { margin:0; word-break:break-word; }
   .qr-one .qr svg { width:70mm; }
   a { color:inherit; text-decoration:none; }
 }
+td.more { white-space:nowrap; font-size:.9rem; }

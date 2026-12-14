@@ -197,6 +197,18 @@
     return null;
   }
 
+  // small links shown next to Copy on /list and on the index: info, QR, and Drive/ES when the row has them
+  function actionLinks(rows, r) {
+    var s = normSlug(r.slug), t = esc(r.title || s), out = [];
+    out.push("<a href=\"" + GO_ROOT + esc(s) + "/info\" aria-label=\"Info for " + t + "\">info</a>");
+    if (isCancelled(r)) return out.join("");
+    out.push("<a href=\"" + GO_ROOT + esc(s) + "/qr\" aria-label=\"QR code for " + t + "\">QR</a>");
+    if ((r.drive || "").trim()) out.push("<a href=\"" + GO_ROOT + esc(s) + "/drive\" aria-label=\"Drive copy of " + t + "\">Drive</a>");
+    var es = spanishRow(rows, r);
+    if (es && normSlug(es.slug || "") !== s) out.push("<a href=\"" + GO_ROOT + esc(s) + "/es\" aria-label=\"Spanish version of " + t + "\" lang=\"es\">ES</a>");
+    return out.join(" · ");
+  }
+
   function showList(rows, prefix) {
     var list = group(rows, prefix);
     var name = prefix ? "Links under " + prefix : "All Math CEO links";
@@ -211,15 +223,14 @@
       " <a href=\"" + GO_ROOT + esc(prefix ? prefix + "/qr" : "qr") + "?sheet=1\">Print QR codes for this list</a></p>" +
       "<table class=\"list\"><caption>Each link's title, permanent address and type</caption><thead><tr>" +
       "<th scope=\"col\">What it opens</th><th scope=\"col\">Permanent link</th><th scope=\"col\">Type</th>" +
-      "<th scope=\"col\">More</th></tr></thead><tbody>";
+      "<th scope=\"col\">More</th><th scope=\"col\"><span class=\"sr-only\">Copy</span></th></tr></thead><tbody>";
     list.forEach(function (r) {
       var s = normSlug(r.slug), off = isCancelled(r), link = permalink(s);
       html += "<tr" + (off ? " class=\"cancelled\"" : "") + "><td>" + esc(r.title || s) + (off ? " <em>(retired)</em>" : "") +
         (r.notes ? "<div class=\"note\">" + esc(r.notes) + "</div>" : "") + "</td>" +
-        "<td><a href=\"" + GO_ROOT + esc(s) + "\"><code>" + esc(link.replace(/^https?:\/\//, "")) + "</code></a> " +
-        copyButton(link, "Copy link for " + (r.title || s)) + "</td><td>" + esc(r.type) + "</td>" +
-        "<td><a href=\"" + GO_ROOT + esc(s) + "/info\" aria-label=\"Info for " + esc(r.title || s) + "\">info</a> · " +
-        "<a href=\"" + GO_ROOT + esc(s) + "/qr\" aria-label=\"QR code for " + esc(r.title || s) + "\">QR</a></td></tr>";
+        "<td><a href=\"" + GO_ROOT + esc(s) + "\"><code>" + esc(link.replace(/^https?:\/\//, "")) + "</code></a></td>" +
+        "<td>" + esc(r.type) + "</td><td class=\"more\">" + actionLinks(rows, r) + "</td>" +
+        "<td>" + copyButton(link, "Copy link for " + (r.title || s)) + "</td></tr>";
     });
     say(html + "</tbody></table>" + allLink());
     wireCopy();
@@ -388,6 +399,6 @@
 
   // expose helpers for the index page and for tests
   window.MathCEOGo = { parseCSV: parseCSV, normSlug: normSlug, finalURL: finalURL, toSeconds: toSeconds, youtubeInfo: youtubeInfo,
-    group: group, driveURL: driveURL, spanishRow: spanishRow, ENDINGS: ENDINGS };
+    group: group, actionLinks: actionLinks, driveURL: driveURL, spanishRow: spanishRow, ENDINGS: ENDINGS };
   if (!window.MATHCEO_GO_NO_REDIRECT) resolve();
 })();
