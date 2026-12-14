@@ -27,7 +27,9 @@ Add a row at the end. The columns are:
 | `type` | `video`, `playlist`, `slides`, `pdf`, `doc`, `sheet`, `canvas`, `image`, `audio`, `web`, `folder` or `form` |
 | `title`| what it is. Pages and screen readers show this title. |
 | `status` | empty, or `CANCELLED` to retire a link (people then see "This link was retired") |
-| `notes`  | anything for you; only the search uses it |
+| `notes`  | anything for you; the search, `/list` and `/info` show it |
+| `drive`  | optional: the Google Drive copy (a file id, or a full `https://` link for a folder). Used by `/drive`. |
+| `es`     | optional: the Spanish version, as another slug (or an `https://` link). Used by `/es`. Not needed when the Spanish slug is `<slug>-es` (or `...-es-pdf` for `...-pdf`). |
 
 A new link works right away (`404.html` handles it). A GitHub Action then gives it its own folder, `go/<slug>/`, and checks the file for typos. If the Action fails, its log names the line with the problem.
 
@@ -45,6 +47,22 @@ A new link works right away (`404.html` handles it). A GitHub Action then gives 
 | `f26/m6/prep-hw`, `f26/m6/ref-hw` | Canvas homework |
 | `f26/c6/coaching` | coaching slides |
 | `img/<name>` | images (or put the image file itself in the repo: its address never changes) |
+
+## Endings that work on every link
+
+Add one of these to the end of any link, or to the start of a group of links:
+
+| ending | what it does | example |
+|---|---|---|
+| `/list` | a page with every permanent link that starts with it, each with its title, notes and a Copy button, plus **Copy all links**. `go/list` lists everything. `.../videos/list` also lists the videos next to it. | `go/hawaii/list`, `go/hawaii/videos/list`, `go/list` |
+| `/qr` | a printable QR code of the permanent link, with Print and PNG/SVG downloads. On a group (`go/hawaii/qr`, or `?sheet=1` from a list) it makes a sheet of QR codes, one per link. | `go/hawaii/video-pele/qr`, `go/hawaii/qr` |
+| `/info` | what the link opens now, its type, status and notes, when it was added and last changed, and its other versions. It does not redirect. | `go/hawaii/video-pele/info` |
+| `/drive` | the Google Drive copy (from the `drive` column), for when YouTube is blocked. Slides, Docs and Drive links simply open as usual. Add `?embed=1` for Drive's player. | `go/hawaii/video-pele/drive` |
+| `/es` | the Spanish version when there is one, otherwise the usual (English) link. | `go/f26/m6/sw/es` |
+
+A QR code always holds the permanent link, so printed codes keep working after a re-upload.
+"Last changed" on `/info` comes from `go/links-meta.json`, which the GitHub Action rebuilds from the history of `links.csv` (about a minute after a change).
+Because of these endings, a slug cannot end in `/list`, `/qr`, `/info`, `/drive` or `/es` (the check script says so).
 
 ## Extras for videos
 

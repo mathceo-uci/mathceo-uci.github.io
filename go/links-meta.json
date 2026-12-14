@@ -1,0 +1,233 @@
+{
+ "repo": "mathceo-uci/mathceo-uci.github.io",
+ "links": {
+  "f26/c6/coaching": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/c6/coaching-pdf": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m4/videos": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-14T15:26:12+00:00",
+   "changed_commit": "5bf5ec8d977c56aa52428d72eed5eafa541e85b3",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m5/videos": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-14T15:26:12+00:00",
+   "changed_commit": "5bf5ec8d977c56aa52428d72eed5eafa541e85b3",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m6/la": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m6/prep-hw": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m6/ref-hw": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m6/sw": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m6/sw-es": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m6/sw-es-pdf": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m6/sw-pdf": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m6/tg": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m6/tg-pdf": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m6/video-atoms-hold-hands": {
+   "added": "2026-12-14T15:26:12+00:00",
+   "changed": "2026-12-14T15:26:12+00:00",
+   "changed_commit": "5bf5ec8d977c56aa52428d72eed5eafa541e85b3",
+   "url_since": "2026-12-14T15:26:12+00:00"
+  },
+  "f26/m6/video-back-to-earth": {
+   "added": "2026-12-14T15:26:12+00:00",
+   "changed": "2026-12-14T15:26:12+00:00",
+   "changed_commit": "5bf5ec8d977c56aa52428d72eed5eafa541e85b3",
+   "url_since": "2026-12-14T15:26:12+00:00"
+  },
+  "f26/m6/video-conjecture-2": {
+   "added": "2026-12-14T15:26:12+00:00",
+   "changed": "2026-12-14T15:26:12+00:00",
+   "changed_commit": "5bf5ec8d977c56aa52428d72eed5eafa541e85b3",
+   "url_since": "2026-12-14T15:26:12+00:00"
+  },
+  "f26/m6/video-conjecture-3": {
+   "added": "2026-12-14T15:26:12+00:00",
+   "changed": "2026-12-14T15:26:12+00:00",
+   "changed_commit": "5bf5ec8d977c56aa52428d72eed5eafa541e85b3",
+   "url_since": "2026-12-14T15:26:12+00:00"
+  },
+  "f26/m6/video-conjecture-4": {
+   "added": "2026-12-14T15:26:12+00:00",
+   "changed": "2026-12-14T15:26:12+00:00",
+   "changed_commit": "5bf5ec8d977c56aa52428d72eed5eafa541e85b3",
+   "url_since": "2026-12-14T15:26:12+00:00"
+  },
+  "f26/m6/video-conjectures": {
+   "added": "2026-12-14T15:26:12+00:00",
+   "changed": "2026-12-14T15:26:12+00:00",
+   "changed_commit": "5bf5ec8d977c56aa52428d72eed5eafa541e85b3",
+   "url_since": "2026-12-14T15:26:12+00:00"
+  },
+  "f26/m6/video-goals": {
+   "added": "2026-12-14T15:26:12+00:00",
+   "changed": "2026-12-14T15:26:12+00:00",
+   "changed_commit": "5bf5ec8d977c56aa52428d72eed5eafa541e85b3",
+   "url_since": "2026-12-14T15:26:12+00:00"
+  },
+  "f26/m6/video-lucha-moves": {
+   "added": "2026-12-14T15:26:12+00:00",
+   "changed": "2026-12-14T15:26:12+00:00",
+   "changed_commit": "5bf5ec8d977c56aa52428d72eed5eafa541e85b3",
+   "url_since": "2026-12-14T15:26:12+00:00"
+  },
+  "f26/m6/video-movie": {
+   "added": "2026-12-14T15:26:12+00:00",
+   "changed": "2026-12-14T15:26:12+00:00",
+   "changed_commit": "5bf5ec8d977c56aa52428d72eed5eafa541e85b3",
+   "url_since": "2026-12-14T15:26:12+00:00"
+  },
+  "f26/m6/video-movie-first-cut": {
+   "added": "2026-12-14T15:26:12+00:00",
+   "changed": "2026-12-14T15:26:12+00:00",
+   "changed_commit": "5bf5ec8d977c56aa52428d72eed5eafa541e85b3",
+   "url_since": "2026-12-14T15:26:12+00:00"
+  },
+  "f26/m6/video-one-counterexample": {
+   "added": "2026-12-14T15:26:12+00:00",
+   "changed": "2026-12-14T15:26:12+00:00",
+   "changed_commit": "5bf5ec8d977c56aa52428d72eed5eafa541e85b3",
+   "url_since": "2026-12-14T15:26:12+00:00"
+  },
+  "f26/m6/video-princess-gotita": {
+   "added": "2026-12-14T15:26:12+00:00",
+   "changed": "2026-12-14T15:26:12+00:00",
+   "changed_commit": "5bf5ec8d977c56aa52428d72eed5eafa541e85b3",
+   "url_since": "2026-12-14T15:26:12+00:00"
+  },
+  "f26/m6/video-quita-parte-revisa": {
+   "added": "2026-12-14T15:26:12+00:00",
+   "changed": "2026-12-14T15:26:12+00:00",
+   "changed_commit": "5bf5ec8d977c56aa52428d72eed5eafa541e85b3",
+   "url_since": "2026-12-14T15:26:12+00:00"
+  },
+  "f26/m6/videos": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-14T15:26:12+00:00",
+   "changed_commit": "5bf5ec8d977c56aa52428d72eed5eafa541e85b3",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "f26/m7/videos": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-14T15:26:12+00:00",
+   "changed_commit": "5bf5ec8d977c56aa52428d72eed5eafa541e85b3",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  },
+  "hawaii/video-body-lengths": {
+   "added": "2026-12-07T20:02:27+00:00",
+   "changed": "2026-12-14T15:00:52+00:00",
+   "changed_commit": "63065b2f7e9a6c60d55f2a8108a8cb6819138137",
+   "url_since": "2026-12-10T05:45:29+00:00"
+  },
+  "hawaii/video-conversions": {
+   "added": "2026-12-07T20:02:27+00:00",
+   "changed": "2026-12-14T15:00:52+00:00",
+   "changed_commit": "63065b2f7e9a6c60d55f2a8108a8cb6819138137",
+   "url_since": "2026-12-10T05:45:29+00:00"
+  },
+  "hawaii/video-goals": {
+   "added": "2026-12-07T20:02:27+00:00",
+   "changed": "2026-12-14T15:00:52+00:00",
+   "changed_commit": "63065b2f7e9a6c60d55f2a8108a8cb6819138137",
+   "url_since": "2026-12-10T05:45:29+00:00"
+  },
+  "hawaii/video-measuring-tape": {
+   "added": "2026-12-07T20:02:27+00:00",
+   "changed": "2026-12-14T15:00:52+00:00",
+   "changed_commit": "63065b2f7e9a6c60d55f2a8108a8cb6819138137",
+   "url_since": "2026-12-10T05:45:29+00:00"
+  },
+  "hawaii/video-more-units-muku": {
+   "added": "2026-12-07T20:02:27+00:00",
+   "changed": "2026-12-14T15:00:52+00:00",
+   "changed_commit": "63065b2f7e9a6c60d55f2a8108a8cb6819138137",
+   "url_since": "2026-12-10T05:45:29+00:00"
+  },
+  "hawaii/video-our-data": {
+   "added": "2026-12-07T20:02:27+00:00",
+   "changed": "2026-12-14T15:00:52+00:00",
+   "changed_commit": "63065b2f7e9a6c60d55f2a8108a8cb6819138137",
+   "url_since": "2026-12-10T05:45:29+00:00"
+  },
+  "hawaii/video-pele": {
+   "added": "2026-12-07T20:02:27+00:00",
+   "changed": "2026-12-14T15:00:52+00:00",
+   "changed_commit": "63065b2f7e9a6c60d55f2a8108a8cb6819138137",
+   "url_since": "2026-12-10T05:45:29+00:00"
+  },
+  "hawaii/video-spin-it": {
+   "added": "2026-12-07T20:02:27+00:00",
+   "changed": "2026-12-14T15:00:52+00:00",
+   "changed_commit": "63065b2f7e9a6c60d55f2a8108a8cb6819138137",
+   "url_since": "2026-12-10T05:45:29+00:00"
+  },
+  "hawaii/videos": {
+   "added": "2026-12-07T20:02:27+00:00",
+   "changed": "2026-12-14T15:00:52+00:00",
+   "changed_commit": "63065b2f7e9a6c60d55f2a8108a8cb6819138137",
+   "url_since": "2026-12-10T05:45:29+00:00"
+  },
+  "hawaii/workbook": {
+   "added": "2026-12-02T23:15:31-05:00",
+   "changed": "2026-12-02T23:15:31-05:00",
+   "changed_commit": "2b92b04b43fa56028821a28e0e4825e2f2aa0e11",
+   "url_since": "2026-12-02T23:15:31-05:00"
+  }
+ }
+}

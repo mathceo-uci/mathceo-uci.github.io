@@ -1,27 +1,39 @@
-slug,url,type,title,status,notes
-f26/m6/tg,https://docs.google.com/presentation/d/1fnakb6Ay7MLYp6AAQmZ7kUNtSL-hYTJ_DYN6Tf8g4TQ/embed?start=false&loop=false&delayms=60000,slides,M6 Modular Atoms - Teaching Guide (TG),,From the 2026-27 calendar (tg-web)
-f26/m6/tg-pdf,https://docs.google.com/presentation/d/1fnakb6Ay7MLYp6AAQmZ7kUNtSL-hYTJ_DYN6Tf8g4TQ/export/pdf,pdf,M6 Modular Atoms - Teaching Guide (PDF),,
-f26/m6/sw,https://docs.google.com/presentation/d/1BXUTx2A1ZjBtDXj3K3plCGp3RoMiWYpENRnapwDaSkI/embed?start=false&loop=false&delayms=60000,slides,M6 Modular Atoms - Student Workbook (SW),,
-f26/m6/sw-pdf,https://docs.google.com/presentation/d/1BXUTx2A1ZjBtDXj3K3plCGp3RoMiWYpENRnapwDaSkI/export/pdf,pdf,M6 Modular Atoms - Student Workbook (PDF),,
-f26/m6/sw-es,https://docs.google.com/presentation/d/1U40_SJ_EkNoMLYqoMVEBb74BHbbiZp19FCiChviAkbk/embed?start=false&loop=false&delayms=60000,slides,M6 Átomos Modulares - Libro del Estudiante (español),,
-f26/m6/sw-es-pdf,https://docs.google.com/presentation/d/1U40_SJ_EkNoMLYqoMVEBb74BHbbiZp19FCiChviAkbk/export/pdf,pdf,M6 Átomos Modulares - Libro del Estudiante (PDF),,
-f26/m6/la,https://docs.google.com/presentation/d/1uWOxe0CiOBy2VXUmO-ZyzKaLmnIUy6ovAa1miZkQnNA/embed?start=false&loop=false&delayms=60000,slides,M6 Modular Atoms - LA Slides,,
-f26/m6/videos,https://www.youtube.com/playlist?list=PLWeVw6PWjyXc,playlist,M6 Modular Atoms - videos (YouTube playlist),,Playlist id checked in YouTube Studio Dec 14 (short new-style id is correct)
-f26/m6/video-movie,https://youtu.be/Ej5R9xTKDOk,video,M6 Modular Atoms - The Movie (storybook movie),,v50 (Dec 14); was v41 youtu.be/AhMiAzvi6n0
-f26/m6/prep-hw,https://canvas.eee.uci.edu/courses/85262/quizzes/466094,canvas,M6 Prep Homework (Canvas),,
-f26/m6/ref-hw,https://canvas.eee.uci.edu/courses/85262/quizzes/466095,canvas,M6 Reflection Homework (Canvas),,
-f26/c6/coaching,https://docs.google.com/presentation/d/1Olhd-5zhpFMH9qNh-qPzgPJBJwv_s_xwP7dhTotBoxo/embed?start=false&loop=false&delayms=60000,slides,C6 Coaching Slides (for M6),,
-f26/c6/coaching-pdf,https://docs.google.com/presentation/d/1Olhd-5zhpFMH9qNh-qPzgPJBJwv_s_xwP7dhTotBoxo/export/pdf,pdf,C6 Coaching Slides (PDF),,
-f26/m4/videos,https://www.youtube.com/playlist?list=PLPd4y9USdx2I,playlist,M4 A Trip to Hawaii - videos (YouTube playlist),,CHECK: playlist id in the calendar looks too short
-f26/m5/videos,https://www.youtube.com/playlist?list=PLF0cCqSzaXRw,playlist,M5 - videos (YouTube playlist),,CHECK: playlist id in the calendar looks too short
-f26/m7/videos,https://www.youtube.com/playlist?list=PLUR0FbfAVaZA,playlist,M7 - videos (YouTube playlist),,CHECK: playlist id in the calendar looks too short
-hawaii/workbook,https://mathceo-uci.github.io/hawaii-workbook/,web,A Trip to Hawaii - PreTeXt workbook,,Example of a link to a page on this site
-hawaii/videos,https://www.youtube.com/playlist?list=PLQuulPWiWICU,playlist,A Trip to Hawaii (CRT Showcase) - mentor videos (YouTube playlist),,"Cartoon v2, 2026-12-07; 720p mp4 + English .srt Was the Drive Media folder 1peeJsXeeNx8wEXXpDY3kMAcYtodgaqpK until 2026-12-10."
-hawaii/video-goals,https://youtu.be/Bb1NwUQ-oRE,video,A Trip to Hawaii - Goals (video),,PreTeXt: module introduction YouTube 2026-12-10 (playlist A Trip to Hawaii (CRT Showcase)); Drive copy was 1LHW5G18293DBIXgLzj-1pEe1ZdTsxTZg.
-hawaii/video-body-lengths,https://youtu.be/4qSq5cgLEzs,video,A Trip to Hawaii - Activity 1.1 Body Lengths (video),,PreTeXt: sec-body-lengths; replaces YouTube AAcg_Y1OpR4 YouTube 2026-12-10 (playlist A Trip to Hawaii (CRT Showcase)); Drive copy was 1iw1h61XQ-rPvKE-RJ9DIZpiQtluyk9Fu.
-hawaii/video-measuring-tape,https://youtu.be/3rG6TXOPH5k,video,A Trip to Hawaii - Activity 1.2 Let's Build a Measuring Tape (video),,PreTeXt: sec-measuring-tape YouTube 2026-12-10 (playlist A Trip to Hawaii (CRT Showcase)); Drive copy was 1UMcB5Jc-Cz7pCdNoAVJFVr5eI0W_FYEL.
-hawaii/video-spin-it,https://youtu.be/TAvsnUaoWYI,video,A Trip to Hawaii - Activity 1.3 Spin It! (video),,PreTeXt: sec-spin-it YouTube 2026-12-10 (playlist A Trip to Hawaii (CRT Showcase)); Drive copy was 1Uyi4Pshmc2Atu34aA9ObXra2YXMOufo_.
-hawaii/video-our-data,https://youtu.be/fclP_fLp3_s,video,A Trip to Hawaii - Activity 1.4 Our Data! (video),,PreTeXt: sec-our-data YouTube 2026-12-10 (playlist A Trip to Hawaii (CRT Showcase)); Drive copy was 1y9_qRRu4EPSdLA7S2L0sLpP9odVdCBnK.
-hawaii/video-conversions,https://youtu.be/NgAtzFHEXYM,video,A Trip to Hawaii - Activity 2.1 Conversions (video),,PreTeXt: sec-conversions; replaces YouTube GvgqJ-iG0LE YouTube 2026-12-10 (playlist A Trip to Hawaii (CRT Showcase)); Drive copy was 1bSZ75J3OFve-u8OueUvHdhnvHVmP8ulC.
-hawaii/video-pele,https://youtu.be/6crTTigXW6U,video,A Trip to Hawaii - Activity 2.3 Pele (video),,PreTeXt: sec-pele YouTube 2026-12-10 (playlist A Trip to Hawaii (CRT Showcase)); Drive copy was 175CohuPUUn1AAePSNcyewpPfqO8eCF9S.
-hawaii/video-more-units-muku,https://youtu.be/vJw5lhQCHmg,video,"A Trip to Hawaii - Activities 2.2, 2.4, 3.1 More Units, the Muku and Reflection (video)",,"PreTeXt: sec-more-units, sec-muku, sec-reflection YouTube 2026-12-10 (playlist A Trip to Hawaii (CRT Showcase)); Drive copy was 1pVx5jCuXGZ4NzxrEK-eOLnv_tU3O8wx9."
+slug,url,type,title,status,notes,drive,es
+f26/m6/tg,https://docs.google.com/presentation/d/1fnakb6Ay7MLYp6AAQmZ7kUNtSL-hYTJ_DYN6Tf8g4TQ/embed?start=false&loop=false&delayms=60000,slides,M6 Modular Atoms - Teaching Guide (TG),,From the 2026-27 calendar (tg-web),,
+f26/m6/tg-pdf,https://docs.google.com/presentation/d/1fnakb6Ay7MLYp6AAQmZ7kUNtSL-hYTJ_DYN6Tf8g4TQ/export/pdf,pdf,M6 Modular Atoms - Teaching Guide (PDF),,,,
+f26/m6/sw,https://docs.google.com/presentation/d/1BXUTx2A1ZjBtDXj3K3plCGp3RoMiWYpENRnapwDaSkI/embed?start=false&loop=false&delayms=60000,slides,M6 Modular Atoms - Student Workbook (SW),,,,
+f26/m6/sw-pdf,https://docs.google.com/presentation/d/1BXUTx2A1ZjBtDXj3K3plCGp3RoMiWYpENRnapwDaSkI/export/pdf,pdf,M6 Modular Atoms - Student Workbook (PDF),,,,
+f26/m6/sw-es,https://docs.google.com/presentation/d/1U40_SJ_EkNoMLYqoMVEBb74BHbbiZp19FCiChviAkbk/embed?start=false&loop=false&delayms=60000,slides,M6 Átomos Modulares - Libro del Estudiante (español),,,,
+f26/m6/sw-es-pdf,https://docs.google.com/presentation/d/1U40_SJ_EkNoMLYqoMVEBb74BHbbiZp19FCiChviAkbk/export/pdf,pdf,M6 Átomos Modulares - Libro del Estudiante (PDF),,,,
+f26/m6/la,https://docs.google.com/presentation/d/1uWOxe0CiOBy2VXUmO-ZyzKaLmnIUy6ovAa1miZkQnNA/embed?start=false&loop=false&delayms=60000,slides,M6 Modular Atoms - LA Slides,,,,
+f26/m6/videos,https://www.youtube.com/playlist?list=PLWeVw6PWjyXc,playlist,M6 Modular Atoms - videos (YouTube playlist),,Playlist id checked on the YouTube channel 2026-12-14 (YouTube now uses short playlist ids),,
+f26/m6/video-goals,https://youtu.be/suj2r5YA7yE,video,M6 Modular Atoms - Goals (video),,Goals (playlist M6 MODULAR ATOMS - FALL 2026); added 2026-12-14,,
+f26/m6/video-movie,https://youtu.be/Ej5R9xTKDOk,video,M6 Modular Atoms - The Movie (storybook movie),,v50 (Dec 14); was v41 youtu.be/AhMiAzvi6n0,,
+f26/m6/video-movie-first-cut,https://youtu.be/U32rOAfBAnk,video,"M6 Modular Atoms - The Movie, first cut (video)",,"Movie, earlier cut (9:49); Drive has THE MOVIE v2 1PReHw52SEfrse5z1tZWQ-uFb3qV_J_DU (not confirmed to be this cut) (playlist M6 MODULAR ATOMS - FALL 2026); added 2026-12-14",,
+f26/m6/video-atoms-hold-hands,https://youtu.be/FTOuDI-oqW8,video,M6 Part 1i) Atoms Hold Hands (video),,Part 1i (playlist M6 MODULAR ATOMS - FALL 2026); added 2026-12-14,,
+f26/m6/video-lucha-moves,https://youtu.be/ABatApv-dts,video,M6 Part 1ii) Your Age with Lucha Moves (video),,Part 1ii (playlist M6 MODULAR ATOMS - FALL 2026); added 2026-12-14,,
+f26/m6/video-quita-parte-revisa,https://youtu.be/uVHkoVaLObM,video,M6 Part 1ii) ¡Quita! ¡Parte! ¡Revisa! (video),,Part 1ii (playlist M6 MODULAR ATOMS - FALL 2026); added 2026-12-14,,
+f26/m6/video-princess-gotita,https://youtu.be/1JKujtTtCFA,video,M6 Part 1iii) Princess Gotita - Odd Is Not Enough (video),,Part 1iii (playlist M6 MODULAR ATOMS - FALL 2026); added 2026-12-14,,
+f26/m6/video-one-counterexample,https://youtu.be/oOLLSQDXruk,video,M6 Part 1iii) One Counterexample Breaks a Legend (video),,Part 1iii (playlist M6 MODULAR ATOMS - FALL 2026); added 2026-12-14,,
+f26/m6/video-back-to-earth,https://youtu.be/zFN81Om9sLQ,video,M6 Part 2ii) Back to Earth - The Storm-Drain Mystery (video),,Part 2ii (playlist M6 MODULAR ATOMS - FALL 2026); added 2026-12-14,,
+f26/m6/video-conjectures,https://youtu.be/E1PzQVGsye0,video,M6 Conjectures - Prove It or Break It (video),,Conjectures overview (playlist M6 MODULAR ATOMS - FALL 2026); added 2026-12-14,,
+f26/m6/video-conjecture-2,https://youtu.be/RDkTXuUgG4M,video,"M6 Conjecture 2 - Prophecy 3, Ammonia in Water's Book (video)",,Conjecture 2 (playlist M6 MODULAR ATOMS - FALL 2026); added 2026-12-14,,
+f26/m6/video-conjecture-3,https://youtu.be/RtNxSOhkWsM,video,"M6 Conjecture 3 - Prophecy 6, Sum Minus 7 (video)",,Conjecture 3 (playlist M6 MODULAR ATOMS - FALL 2026); added 2026-12-14,,
+f26/m6/video-conjecture-4,https://youtu.be/Lg1anT_Y9F8,video,M6 Conjecture 4 - The Legend of Products (video),,Conjecture 4 (playlist M6 MODULAR ATOMS - FALL 2026); added 2026-12-14,,
+f26/m6/prep-hw,https://canvas.eee.uci.edu/courses/85262/quizzes/466094,canvas,M6 Prep Homework (Canvas),,,,
+f26/m6/ref-hw,https://canvas.eee.uci.edu/courses/85262/quizzes/466095,canvas,M6 Reflection Homework (Canvas),,,,
+f26/c6/coaching,https://docs.google.com/presentation/d/1Olhd-5zhpFMH9qNh-qPzgPJBJwv_s_xwP7dhTotBoxo/embed?start=false&loop=false&delayms=60000,slides,C6 Coaching Slides (for M6),,,,
+f26/c6/coaching-pdf,https://docs.google.com/presentation/d/1Olhd-5zhpFMH9qNh-qPzgPJBJwv_s_xwP7dhTotBoxo/export/pdf,pdf,C6 Coaching Slides (PDF),,,,
+f26/m4/videos,https://www.youtube.com/playlist?list=PLPd4y9USdx2I,playlist,M4 A Trip to Hawaii - videos (YouTube playlist),,Playlist id checked on the YouTube channel 2026-12-14 (YouTube now uses short playlist ids),,
+f26/m5/videos,https://www.youtube.com/playlist?list=PLF0cCqSzaXRw,playlist,M5 - videos (YouTube playlist),,Playlist id checked on the YouTube channel 2026-12-14 (YouTube now uses short playlist ids),,
+f26/m7/videos,https://www.youtube.com/playlist?list=PLUR0FbfAVaZA,playlist,M7 - videos (YouTube playlist),,Playlist id checked on the YouTube channel 2026-12-14 (YouTube now uses short playlist ids),,
+hawaii/workbook,https://mathceo-uci.github.io/hawaii-workbook/,web,A Trip to Hawaii - PreTeXt workbook,,Example of a link to a page on this site,,
+hawaii/videos,https://www.youtube.com/playlist?list=PLQuulPWiWICU,playlist,A Trip to Hawaii (CRT Showcase) - mentor videos (YouTube playlist),,"Cartoon v2, 2026-12-07; 720p mp4 + English .srt Was the Drive Media folder 1peeJsXeeNx8wEXXpDY3kMAcYtodgaqpK until 2026-12-10.",https://drive.google.com/drive/folders/1peeJsXeeNx8wEXXpDY3kMAcYtodgaqpK,
+hawaii/video-goals,https://youtu.be/Bb1NwUQ-oRE,video,A Trip to Hawaii - Goals (video),,PreTeXt: module introduction YouTube 2026-12-10 (playlist A Trip to Hawaii (CRT Showcase)); Drive copy was 1LHW5G18293DBIXgLzj-1pEe1ZdTsxTZg.,1LHW5G18293DBIXgLzj-1pEe1ZdTsxTZg,
+hawaii/video-body-lengths,https://youtu.be/4qSq5cgLEzs,video,A Trip to Hawaii - Activity 1.1 Body Lengths (video),,PreTeXt: sec-body-lengths; replaces YouTube AAcg_Y1OpR4 YouTube 2026-12-10 (playlist A Trip to Hawaii (CRT Showcase)); Drive copy was 1iw1h61XQ-rPvKE-RJ9DIZpiQtluyk9Fu.,1iw1h61XQ-rPvKE-RJ9DIZpiQtluyk9Fu,
+hawaii/video-measuring-tape,https://youtu.be/3rG6TXOPH5k,video,A Trip to Hawaii - Activity 1.2 Let's Build a Measuring Tape (video),,PreTeXt: sec-measuring-tape YouTube 2026-12-10 (playlist A Trip to Hawaii (CRT Showcase)); Drive copy was 1UMcB5Jc-Cz7pCdNoAVJFVr5eI0W_FYEL.,1UMcB5Jc-Cz7pCdNoAVJFVr5eI0W_FYEL,
+hawaii/video-spin-it,https://youtu.be/TAvsnUaoWYI,video,A Trip to Hawaii - Activity 1.3 Spin It! (video),,PreTeXt: sec-spin-it YouTube 2026-12-10 (playlist A Trip to Hawaii (CRT Showcase)); Drive copy was 1Uyi4Pshmc2Atu34aA9ObXra2YXMOufo_.,1Uyi4Pshmc2Atu34aA9ObXra2YXMOufo_,
+hawaii/video-our-data,https://youtu.be/fclP_fLp3_s,video,A Trip to Hawaii - Activity 1.4 Our Data! (video),,PreTeXt: sec-our-data YouTube 2026-12-10 (playlist A Trip to Hawaii (CRT Showcase)); Drive copy was 1y9_qRRu4EPSdLA7S2L0sLpP9odVdCBnK.,1y9_qRRu4EPSdLA7S2L0sLpP9odVdCBnK,
+hawaii/video-conversions,https://youtu.be/NgAtzFHEXYM,video,A Trip to Hawaii - Activity 2.1 Conversions (video),,PreTeXt: sec-conversions; replaces YouTube GvgqJ-iG0LE YouTube 2026-12-10 (playlist A Trip to Hawaii (CRT Showcase)); Drive copy was 1bSZ75J3OFve-u8OueUvHdhnvHVmP8ulC.,1bSZ75J3OFve-u8OueUvHdhnvHVmP8ulC,
+hawaii/video-pele,https://youtu.be/6crTTigXW6U,video,A Trip to Hawaii - Activity 2.3 Pele (video),,PreTeXt: sec-pele YouTube 2026-12-10 (playlist A Trip to Hawaii (CRT Showcase)); Drive copy was 175CohuPUUn1AAePSNcyewpPfqO8eCF9S.,175CohuPUUn1AAePSNcyewpPfqO8eCF9S,
+hawaii/video-more-units-muku,https://youtu.be/vJw5lhQCHmg,video,"A Trip to Hawaii - Activities 2.2, 2.4, 3.1 More Units, the Muku and Reflection (video)",,"PreTeXt: sec-more-units, sec-muku, sec-reflection YouTube 2026-12-10 (playlist A Trip to Hawaii (CRT Showcase)); Drive copy was 1pVx5jCuXGZ4NzxrEK-eOLnv_tU3O8wx9.",1pVx5jCuXGZ4NzxrEK-eOLnv_tU3O8wx9,
